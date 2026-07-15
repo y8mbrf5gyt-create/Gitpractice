@@ -1,2 +1,2 @@
 # Gitpractice
-Just doing Git practice and learning  
+Just doing Git practice and learning added extra sentences to test git status
